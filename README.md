@@ -71,7 +71,7 @@ Composite index: `orders(order_status, order_purchase_timestamp)`.
 | Rows emitted by scan | 99,441 | 7,069 | 92.89% |
 | Matching orders | 7,069 | 7,069 | Same result |
 
-The January 2018 delivered-order count was tested using `IGNORE INDEX` and `FORCE INDEX` with `EXPLAIN ANALYZE`. The access path changed from a full table scan to a covering index range scan. These are observed results from one comparison, not a general speed guarantee or a repeated-run median.
+The January 2018 delivered-order count was tested using `IGNORE INDEX` and `FORCE INDEX` with `EXPLAIN ANALYZE`. The access path changed from a full table scan to a covering index range scan.
 
 ![Before optimization](Screenshots/Query_Before_Optimization.png)
 
