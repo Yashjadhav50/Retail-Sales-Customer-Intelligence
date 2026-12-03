@@ -38,25 +38,6 @@ Source: [Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/da
 | geolocation | 1,000,163 |
 | Total | 1,550,922 |
 
-## Reproduce the project
-
-1. Install MySQL 8.0 (8.0.18+ for EXPLAIN ANALYZE) and MySQL Workbench.
-2. Download the dataset. Update the CSV paths in `SQL/03_import_data.sql` to your local directory. Use the corrected import script, not the initial failed version.
-3. For a trusted local server, temporarily enable `local_infile` on server and client if needed. Run scripts in numerical order; import only into empty tables. Disable local importing afterward.
-4. Verify row counts and foreign-key integrity before analysis. For expensive geolocation checks, run individual queries and adjust the Workbench read timeout if needed.
-
-| Script | Purpose |
-|---|---|
-| 01_database_setup.sql | Create schema |
-| 02_create_tables.sql | Define tables and constraints |
-| 03_import_data.sql | Bulk import CSVs |
-| 04_data_validation.sql | Validate counts, integrity and data quality |
-| 05_data_cleaning.sql | Non-destructive cleaning views |
-| 06_exploratory_analysis.sql | Seven exploratory analyses |
-| 07_advanced_analysis.sql | Seven advanced analyses |
-| 08_views_and_procedures.sql | Reusable KPI reporting |
-| 09_query_optimization.sql | Index and execution plan comparison |
-
 ## Business analysis
 
 Exploratory: revenue and average order value, monthly trends, category and state performance, payment methods, delivery performance and customer ratings.
